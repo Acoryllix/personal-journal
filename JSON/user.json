@@ -1,0 +1,36 @@
+{
+    "Name": "Akita",
+    "Age": 38,
+    "Sex": "Male",
+    "IsEmployed": false,
+    "Friends": [
+        {
+            "Name": "Bru",
+            "Age": 36,
+            "Sex": "Male",
+            "IsEmployed": false,
+            "Friends": [
+                {
+                    "Name": "Carina",
+                    "Age": 28,
+                    "Sex": "Female",
+                    "IsEmployed": true
+                }
+            ]
+        },
+        {
+            "Name": "Nao",
+            "Age": 18,
+            "Sex": "Female",
+            "IsEmployed":false,
+            "Friends": [
+                {
+                        "Name": "Yuu",
+                        "Age": 18,
+                        "Sex": "Male",
+                        "IsEmployed": false
+                }
+            ]
+        }
+    ]
+}
